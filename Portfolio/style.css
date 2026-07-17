@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", serif;
+}
+
+/* Navigation */
+
+nav {
+    padding: 10px 15px;
+    font-size: 22px;
+}
+
+nav a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Header */
+
+.header {
+    padding: 20px 15px;
+}
+
+.header img {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+}
+
+.info {
+    margin-top: 25px;
+}
+
+.info h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.info h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.address {
+    font-size: 20px;
+}
+
+/* Sections */
+
+section {
+    padding: 10px 15px;
+}
+
+section h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+ul {
+    font-size: 20px;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+ul a {
+    color: blue;
+}
+
+/* Footer */
+
+footer {
+    padding: 10px 15px;
+    font-size: 20px;
+}
+
+hr {
+    border: 1px solid #cfcfcf;
+}
